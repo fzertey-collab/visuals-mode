@@ -1,16 +1,16 @@
 {
-    "version":  "1.0.0+b42",
+    "version":  "1.0.0+b43",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
-                      "+ HUD Fix: синхронизация общего стиля HUD при включении и чёткий контраст стиля Marble",
-                      "+ HUD Style Marble: новый стиль Marble по примеру WaterMark.java",
-                      "+ Font / HitColor: чёткий шрифт и окрашивание брони при ударе"
+                      "+ HUD: добавлены настройки TargetHUD прямо в модуль HUD (Стиль TargetHUD, Target: Только игроки, Target: Время)",
+                      "+ HUD Fix: синхронизация общего стиля HUD и стиль Marble",
+                      "+ Font / HitColor: чёткий шрифт и окрашивание брони при попадании"
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://raw.githubusercontent.com/fzertey-collab/visuals-mode/main/visuals-1.0.0.jar?v=b42",
-                "sha256":  "29c5c7ba5621a87f5fd3bfba5862854c6475b2b3a9a847fd785e4a82b9b2db3e"
+                "url":  "https://raw.githubusercontent.com/fzertey-collab/visuals-mode/main/visuals-1.0.0.jar?v=b43",
+                "sha256":  "d363f2af284697b2dc4aae8dae5f224e6e57c8cecc33e8ae4305eb4e646c3427"
             },
     "dependencies":  [
                          {
