@@ -1,16 +1,15 @@
 {
-    "version":  "1.0.0+b34",
+    "version":  "1.0.0+b35",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
-                      "+ Weather: следы от шагов на снегу и в дождь, приминание сугробов, брызги в лужах и накопление снега/луж от падающих частиц",
-                      "+ Weather: объёмный 3D-снег, сугробы, дождь, лужи с рябью и метель",
-                      "+ SwingAnimations: перемещение предметов в руке мышкой и размер колёсиком (по наведению в чате)"
+                      "+ Weather: следы появляются только при наступании на снег/сугробы или воду/лужи",
+                      "+ Weather: объёмный 3D-снег, сугробы, дождь, лужи с рябью и метель"
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://raw.githubusercontent.com/fzertey-collab/visuals-mode/main/visuals-1.0.0.jar?v=b34",
-                "sha256":  "d68071de8b91221ed9d92a7d8e48b558b1301ec0bffd75c5ddb88ebf0af8f8a1"
+                "url":  "https://raw.githubusercontent.com/fzertey-collab/visuals-mode/main/visuals-1.0.0.jar?v=b35",
+                "sha256":  "09b69b2c5a1dc7b08c9b4da6360dc0e33207da1c1c355d9638f723dc4bb78b52"
             },
     "dependencies":  [
                          {
