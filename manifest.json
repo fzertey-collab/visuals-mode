@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.0+b66",
+    "version":  "1.0.0+b67",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
+                      "+ Fullbright Fix: исправлено залипание Fullbright при выключении Atmosphere или самой настройки",
                       "+ Search Fix: поиск в меню теперь ищет и по настройкам внутри модулей (например, Fullbright находит Atmosphere · Fullbright)",
                       "+ GPU Shaders Optimization: перенос 3D боксов и хитбоксов на аппаратный GPU Instancing (GL_LINES / GL_TRIANGLES по 10 float на бокс вместо 60 вершин на CPU, снижение нагрузки на шину и процессор до 90%)",
                       "+ ColorPicker Fix: зафиксировано окно палитры (больше не ездит за мышкой), мгновенный выбор оттенка кликом, плавная протяжка и 9 быстрых пресетов цветов",
@@ -19,8 +20,8 @@
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b66/visuals-1.0.0.jar",
-                "sha256":  "2484e46950f150c7950e291064cf30f7ab3c6d33fec74669f77a3823c084ca39"
+                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b67/visuals-1.0.0.jar",
+                "sha256":  "b2d4ba46a9379dd7f8eb40d2dd44ad4dd6765b60869b5f3d796bbe589954be6a"
             },
     "dependencies":  [
                          {
