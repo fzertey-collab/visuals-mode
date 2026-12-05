@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.0+b65",
+    "version":  "1.0.0+b66",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
+                      "+ Search Fix: поиск в меню теперь ищет и по настройкам внутри модулей (например, Fullbright находит Atmosphere · Fullbright)",
                       "+ GPU Shaders Optimization: перенос 3D боксов и хитбоксов на аппаратный GPU Instancing (GL_LINES / GL_TRIANGLES по 10 float на бокс вместо 60 вершин на CPU, снижение нагрузки на шину и процессор до 90%)",
                       "+ ColorPicker Fix: зафиксировано окно палитры (больше не ездит за мышкой), мгновенный выбор оттенка кликом, плавная протяжка и 9 быстрых пресетов цветов",
                       "+ Config Manager: полноценное управление конфигами в Meteor GUI (создание, ввод имени, сохранение, загрузка и удаление)",
@@ -18,8 +19,8 @@
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b65/visuals-1.0.0.jar",
-                "sha256":  "d5b01baf3ce6011f5503e3aeec200d6ccbf211fc730a17d2a8bda4a877f9a719"
+                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b66/visuals-1.0.0.jar",
+                "sha256":  "2484e46950f150c7950e291064cf30f7ab3c6d33fec74669f77a3823c084ca39"
             },
     "dependencies":  [
                          {
