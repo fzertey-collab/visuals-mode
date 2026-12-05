@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.0+b73",
+    "version":  "1.0.0+b74",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
+                      "+ Spheres \u0026 AuctionHelper: исправлен приоритет текстур PROFILE для сфер с CustomModelData в руках/хотбаре и шалкерах; в AuctionHelper исправлен парсинг цен с несколькими разделителями (1.500.000), защита от случайной покупки при вводе в поиске сундуков и ложных срабатываний вне аукциона",
                       "+ ShulkerPreview: при наведении на шалкер на аукционе в заголовке показывается цена лота и продавец внизу карточки",
                       "+ CommandMacros: добавлена кнопка «глазик» возле каждой команды для скрытия уведомления при её запуске",
                       "+ Custom Totems: в ShulkerPreview и HUD-иконках теперь рендерятся кастомные модели и текстуры тотемов/предметов (ITEM_MODEL и CUSTOM_MODEL_DATA)",
@@ -26,8 +27,8 @@
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b73/visuals-1.0.0.jar",
-                "sha256":  "cb578fae0097f91bf7ea683d0a94350e753a1a17cefb79d030d49c52feaa364e"
+                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b74/visuals-1.0.0.jar",
+                "sha256":  "80a536eb28e9e16f4bdea0eb973839c7221b7c550b9bafab56eabdb67362d661"
             },
     "dependencies":  [
                          {
