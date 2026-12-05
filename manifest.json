@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.0+b72",
+    "version":  "1.0.0+b73",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
+                      "+ ShulkerPreview: при наведении на шалкер на аукционе в заголовке показывается цена лота и продавец внизу карточки",
                       "+ CommandMacros: добавлена кнопка «глазик» возле каждой команды для скрытия уведомления при её запуске",
                       "+ Custom Totems: в ShulkerPreview и HUD-иконках теперь рендерятся кастомные модели и текстуры тотемов/предметов (ITEM_MODEL и CUSTOM_MODEL_DATA)",
                       "+ ShulkerPreview: кастомные сферы и головы игроков теперь рисуются с реальной текстурой скина (лицо + внешний слой) вместо заглушки-кружка",
@@ -25,8 +26,8 @@
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b72/visuals-1.0.0.jar",
-                "sha256":  "2ce09924fa527ca8ab7a6d55e9e1d2bb655c53799fc00686e0e8402b895468c1"
+                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b73/visuals-1.0.0.jar",
+                "sha256":  "cb578fae0097f91bf7ea683d0a94350e753a1a17cefb79d030d49c52feaa364e"
             },
     "dependencies":  [
                          {
