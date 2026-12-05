@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.0+b70",
+    "version":  "1.0.0+b71",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
+                      "+ Custom Totems: в ShulkerPreview и HUD-иконках теперь рендерятся кастомные модели и текстуры тотемов/предметов (ITEM_MODEL и CUSTOM_MODEL_DATA)",
                       "+ ShulkerPreview: кастомные сферы и головы игроков теперь рисуются с реальной текстурой скина (лицо + внешний слой) вместо заглушки-кружка",
                       "+ Trajectory3D: вместо кольца приземления теперь рендерится светящийся 3D-куб со стеклянной заливкой и белым ядром граней",
                       "+ Visuals Audit (b68): исправлены 2D-метки Trajectory3D и Waypoints, сброс Spawner/Weather/TargetHUD при смене мира, Zoom/FreeLook/MotionBlur/EnchantGlint/KillEffect/SwingAnimations, сохранение стилей HUD, хотбар в Spectator, F1 (hudHidden) для всех виджетов и гонка потоков NotificationManager",
@@ -23,8 +24,8 @@
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b70/visuals-1.0.0.jar",
-                "sha256":  "0163894ec55676a45627922aeb53be0331993f3fb92601bc6f7ebfd698f6d711"
+                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b71/visuals-1.0.0.jar",
+                "sha256":  "68ee05516189b371f2b1755a256331a369d64614c58ed43c5ddcdfc5aabc61c3"
             },
     "dependencies":  [
                          {
