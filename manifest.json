@@ -1,8 +1,9 @@
 {
-    "version":  "1.0.0+b74",
+    "version":  "1.0.0+b75",
     "minecraftVersion":  "1.21.11",
     "fabricLoaderVersion":  "0.18.4",
     "changelog":  [
+                      "+ Waper HUD: новый единый стиль HUD (тёмно-графитовые карточки, пилюля Watermark с головой/FPS/сервером, TargetHUD с кольцом HP, слоты брони/расходников, Potions/Cooldowns/Hotkeys/Media/Hotbar/Notifications)",
                       "+ Spheres \u0026 AuctionHelper: исправлен приоритет текстур PROFILE для сфер с CustomModelData в руках/хотбаре и шалкерах; в AuctionHelper исправлен парсинг цен с несколькими разделителями (1.500.000), защита от случайной покупки при вводе в поиске сундуков и ложных срабатываний вне аукциона",
                       "+ ShulkerPreview: при наведении на шалкер на аукционе в заголовке показывается цена лота и продавец внизу карточки",
                       "+ CommandMacros: добавлена кнопка «глазик» возле каждой команды для скрытия уведомления при её запуске",
@@ -27,8 +28,8 @@
                   ],
     "mod":  {
                 "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b74/visuals-1.0.0.jar",
-                "sha256":  "80a536eb28e9e16f4bdea0eb973839c7221b7c550b9bafab56eabdb67362d661"
+                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b75/visuals-1.0.0.jar",
+                "sha256":  "c712eadbd00f9f53316cf549f34549e0b2a596a374352fc20907db0e48e23b18"
             },
     "dependencies":  [
                          {
