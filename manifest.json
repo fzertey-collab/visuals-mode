@@ -1,51 +1,31 @@
 {
-    "version":  "1.0.0+b75",
-    "minecraftVersion":  "1.21.11",
-    "fabricLoaderVersion":  "0.18.4",
-    "changelog":  [
-                      "+ Waper HUD: новый единый стиль HUD (тёмно-графитовые карточки, пилюля Watermark с головой/FPS/сервером, TargetHUD с кольцом HP, слоты брони/расходников, Potions/Cooldowns/Hotkeys/Media/Hotbar/Notifications)",
-                      "+ Spheres \u0026 AuctionHelper: исправлен приоритет текстур PROFILE для сфер с CustomModelData в руках/хотбаре и шалкерах; в AuctionHelper исправлен парсинг цен с несколькими разделителями (1.500.000), защита от случайной покупки при вводе в поиске сундуков и ложных срабатываний вне аукциона",
-                      "+ ShulkerPreview: при наведении на шалкер на аукционе в заголовке показывается цена лота и продавец внизу карточки",
-                      "+ CommandMacros: добавлена кнопка «глазик» возле каждой команды для скрытия уведомления при её запуске",
-                      "+ Custom Totems: в ShulkerPreview и HUD-иконках теперь рендерятся кастомные модели и текстуры тотемов/предметов (ITEM_MODEL и CUSTOM_MODEL_DATA)",
-                      "+ ShulkerPreview: кастомные сферы и головы игроков теперь рисуются с реальной текстурой скина (лицо + внешний слой) вместо заглушки-кружка",
-                      "+ Trajectory3D: вместо кольца приземления теперь рендерится светящийся 3D-куб со стеклянной заливкой и белым ядром граней",
-                      "+ Visuals Audit (b68): исправлены 2D-метки Trajectory3D и Waypoints, сброс Spawner/Weather/TargetHUD при смене мира, Zoom/FreeLook/MotionBlur/EnchantGlint/KillEffect/SwingAnimations, сохранение стилей HUD, хотбар в Spectator, F1 (hudHidden) для всех виджетов и гонка потоков NotificationManager",
-                      "+ Fullbright Fix: исправлено залипание Fullbright при выключении Atmosphere или самой настройки",
-                      "+ Search Fix: поиск в меню теперь ищет и по настройкам внутри модулей (например, Fullbright находит Atmosphere · Fullbright)",
-                      "+ GPU Shaders Optimization: перенос 3D боксов и хитбоксов на аппаратный GPU Instancing (GL_LINES / GL_TRIANGLES по 10 float на бокс вместо 60 вершин на CPU, снижение нагрузки на шину и процессор до 90%)",
-                      "+ ColorPicker Fix: зафиксировано окно палитры (больше не ездит за мышкой), мгновенный выбор оттенка кликом, плавная протяжка и 9 быстрых пресетов цветов",
-                      "+ Config Manager: полноценное управление конфигами в Meteor GUI (создание, ввод имени, сохранение, загрузка и удаление)",
-                      "+ MeteorGUI Redesign: обновлён дизайн по примерам (3-колоночный Masonry с карточками модулей, чекбоксами [✓], слайдерами с бейджами значений, дропдаунами и цветовыми плашками)",
-                      "+ Нижний плавающий док (Capsule Dock): иконки Combat, Movement, Render, Misc, Helpers, Settings и аватар",
-                      "+ Центральный модал (Overlay): поиск элементов по меню в реальном времени, описание категорий, превью модулей и профиль CatFly",
-                      "+ Плавающая кнопка поиска в правом нижнем углу",
-                      "+ MeteorGui: новый 3-колоночный GUI в стиле Meteor (Категории | Модули | Настройки)",
-                      "+ ClickGUI: стиль по умолчанию Meteor (также доступны Modern и Dropdown) с быстрым переключением прямо из меню",
-                      "+ Исправлен краш ArrayIndexOutOfBoundsException при открытии Meteor GUI",
-                      "+ AuctionHelper: умный сканер аукциона, нахождение самого дешёвого лота, золотая подсветка TOP 1, ценники на слотах, инфо-панель и быстрая покупка (Space)",
-                      "+ HungerHUD: насыщение в виде 10 золотых сердец + полоска голода"
-                  ],
-    "mod":  {
-                "fileName":  "visuals-1.0.0.jar",
-                "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b75/visuals-1.0.0.jar",
-                "sha256":  "c712eadbd00f9f53316cf549f34549e0b2a596a374352fc20907db0e48e23b18"
-            },
-    "dependencies":  [
-                         {
-                             "fileName":  "fabric-api-0.141.6+1.21.11.jar",
-                             "url":  "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b65/fabric-api-0.141.6+1.21.11.jar",
-                             "sha256":  "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
-                         },
-                         {
-                             "fileName":  "sodium-fabric-0.8.14+mc1.21.11.jar",
-                             "url":  "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
-                             "sha256":  "fd2619eff5da6b9ba6304b8b72ac3fe132c30e0bd5d675e4581eda417a272f5d"
-                         },
-                         {
-                             "fileName":  "iris-fabric-1.10.8+mc1.21.11.jar",
-                             "url":  "https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar",
-                             "sha256":  "5b6b5124c74407ffe4945f8da61491731cbf697f0bba4b14257e0ff977dac087"
-                         }
-                     ]
+  "version": "1.0.0+b76",
+  "minecraftVersion": "1.21.11",
+  "fabricLoaderVersion": "0.18.4",
+  "changelog": [
+    "+ GPU Shaders Optimization: перенос 3D боксов и хитбоксов на аппаратный GPU Instancing (GL_LINES / GL_TRIANGLES по 10 float на бокс вместо 60 вершин на CPU, снижение нагрузки на шину и процессор до 90%)",
+    "+ ColorPicker Fix: зафиксировано окно палитры (больше не ездит за мышкой), мгновенный выбор оттенка кликом, плавная протяжка и 9 быстрых пресетов цветов",
+    "+ Config Manager: полноценное управление конфигами в Meteor GUI (создание, ввод имени, сохранение, загрузка и удаление)",
+    "+ MeteorGUI Redesign: обновлён дизайн по примерам (3-колоночный Masonry с карточками модулей, чекбоксами [✓], слайдерами с бейджами значений, дропдаунами и цветовыми плашками)",
+    "+ Нижний плавающий док (Capsule Dock): иконки Combat, Movement, Render, Misc, Helpers, Settings и аватар",
+    "+ Центральный модал (Overlay): поиск элементов по меню в реальном времени, описание категорий, превью модулей и профиль CatFly",
+    "+ Плавающая кнопка поиска в правом нижнем углу",
+    "+ MeteorGui: новый 3-колоночный GUI в стиле Meteor (Категории | Модули | Настройки)",
+    "+ ClickGUI: стиль по умолчанию Meteor (также доступны Modern и Dropdown) с быстрым переключением прямо из меню",
+    "+ Исправлен краш ArrayIndexOutOfBoundsException при открытии Meteor GUI",
+    "+ AuctionHelper: умный сканер аукциона, нахождение самого дешёвого лота, золотая подсветка TOP 1, ценники на слотах, инфо-панель и быстрая покупка (Space)",
+    "+ HungerHUD: насыщение в виде 10 золотых сердец + полоска голода"
+  ],
+  "mod": {
+    "fileName": "visuals-1.0.0.jar",
+    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b76/visuals-1.0.0.jar",
+    "sha256": "715bb466d818bc3d10d2513462006a3dc146e73a4de0c51e1d26767096cb5988"
+  },
+  "dependencies": [
+    {
+      "fileName": "fabric-api-0.141.6+1.21.11.jar",
+      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b76/fabric-api-0.141.6+1.21.11.jar",
+      "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+    }
+  ]
 }
