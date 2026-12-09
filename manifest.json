@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0+b83",
+  "version": "1.0.0+b84",
   "minecraftVersion": "1.21.11",
   "fabricLoaderVersion": "0.18.4",
   "changelog": [
@@ -18,13 +18,13 @@
   ],
   "mod": {
     "fileName": "visuals-1.0.0.jar",
-    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b83/visuals-1.0.0.jar",
-    "sha256": "83498f3cfde539f3ef65c36eb2070deabc1679405de50110fb19ad8eb315c399"
+    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b84/visuals-1.0.0.jar",
+    "sha256": "486d6662f9a451853c35d3772e4ee8e6fe3836198cd21cc1225fab3e959da40a"
   },
   "dependencies": [
     {
       "fileName": "fabric-api-0.141.6+1.21.11.jar",
-      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b83/fabric-api-0.141.6+1.21.11.jar",
+      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b84/fabric-api-0.141.6+1.21.11.jar",
       "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
     }
   ]
