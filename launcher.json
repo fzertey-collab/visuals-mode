@@ -1,5 +1,5 @@
 {
-    "version":  "1.2.3",
-    "url":  "https://raw.githubusercontent.com/fzertey-collab/visuals-mode/main/visuals-launcher.exe?v=1.2.3",
-    "sha256":  "697c8e1c5addc4516cb438109c80cb4cce528f8fa070017f61973e61f76cac25"
+  "sha256": "36facfc58036594f1eabf44acd0d4cd420c6b9e2b91fd0ff045ea061acd8144a",
+  "version": "1.2.20",
+  "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/launcher-v1.2.20/visuals-launcher.exe"
 }
