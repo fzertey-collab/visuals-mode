@@ -1,8 +1,9 @@
 {
-  "version": "1.0.0+b96",
+  "version": "1.0.0+b97",
   "minecraftVersion": "1.21.11",
   "fabricLoaderVersion": "0.18.4",
   "changelog": [
+    "+ Visuals HUD: уведомление с названием модуля под Watermark, зелёная галочка при включении и красный крестик при выключении.",
     "+ Плавный захват HUD в редакторе и чате, раскрытие Visuals ClickGUI сверху.",
     "+ Visuals ClickGUI: обновлены вкладки и карточки, поиск получил Ctrl+F, очистку и приоритет точных совпадений.",
     "+ SafeWalk сохраняет ручной Shift и допускает свес над боковой гранью для строительства с FastPlace.",
@@ -13,18 +14,17 @@
     "+ Исправлена загрузка фона главного меню после выхода из одиночного мира.",
     "+ В карточке HUD появилась кнопка «Превью HUD». Смена стиля в Visuals ClickGUI сразу открывает живой предпросмотр.",
     "+ Редактор HUD с живым превью, переход из поиска к настройке, избранное по конфигам и одноразовый запуск предыдущей сборки из вкладки крашей.",
-    "+ Visuals ClickGUI — исправлены значки избранного и назначения клавиш, подписи поиска и сортировки.",
-    "+ Visuals ClickGUI — поиск по настройкам всех категорий, свёрнутые карточки и отдельная иконка для каждого модуля."
+    "+ Visuals ClickGUI — исправлены значки избранного и назначения клавиш, подписи поиска и сортировки."
   ],
   "mod": {
     "fileName": "visuals-1.0.0.jar",
-    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b96/visuals-1.0.0.jar",
-    "sha256": "0311c1ed2588c964f00c6fcb2691247006cbf4919fad302ccea2ee384e906156"
+    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b97/visuals-1.0.0.jar",
+    "sha256": "a9936a7488601b6ffc007d6f7724d287375be11b165cd37d786ec6d16d92bfa7"
   },
   "dependencies": [
     {
       "fileName": "fabric-api-0.141.6+1.21.11.jar",
-      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b96/fabric-api-0.141.6+1.21.11.jar",
+      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b97/fabric-api-0.141.6+1.21.11.jar",
       "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
     }
   ]
