@@ -1,8 +1,9 @@
 {
-  "version": "1.0.0+b92",
+  "version": "1.0.0+b93",
   "minecraftVersion": "1.21.11",
   "fabricLoaderVersion": "0.18.4",
   "changelog": [
+    "+ SafeWalk заранее включает обычное приседание. Можно подойти к боковой грани и поставить следующий блок.",
     "+ SafeWalk останавливает игрока чуть раньше края блока.",
     "+ HUD: дополнительные виджеты получили оформление Visuals. Профили с Clean Pill и Spooky Glass переводятся на Visuals.",
     "+ Movement: SafeWalk удерживает игрока на краю блока при ходьбе.",
@@ -13,18 +14,17 @@
     "+ Visuals ClickGUI — поиск по настройкам всех категорий, свёрнутые карточки и отдельная иконка для каждого модуля.",
     "+ Visuals ClickGUI: верхние вкладки Visuals, Movement и Misc, карточки настроек, поиск и избранное.",
     "+ GPU Shaders Optimization: перенос 3D боксов и хитбоксов на аппаратный GPU Instancing (GL_LINES / GL_TRIANGLES по 10 float на бокс вместо 60 вершин на CPU, снижение нагрузки на шину и процессор до 90%)",
-    "+ ColorPicker Fix: зафиксировано окно палитры (больше не ездит за мышкой), мгновенный выбор оттенка кликом, плавная протяжка и 9 быстрых пресетов цветов",
-    "+ Config Manager: полноценное управление конфигами в Meteor GUI (создание, ввод имени, сохранение, загрузка и удаление)"
+    "+ ColorPicker Fix: зафиксировано окно палитры (больше не ездит за мышкой), мгновенный выбор оттенка кликом, плавная протяжка и 9 быстрых пресетов цветов"
   ],
   "mod": {
     "fileName": "visuals-1.0.0.jar",
-    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b92/visuals-1.0.0.jar",
-    "sha256": "339bf7a1ada98114bab09fb4b3e198572fd4c5471290b2ae73cad97b737d0d28"
+    "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b93/visuals-1.0.0.jar",
+    "sha256": "0e26c4a01d09739e0ed0b42d2ed1c4d56404afc3ea1284547095bab04b86d763"
   },
   "dependencies": [
     {
       "fileName": "fabric-api-0.141.6+1.21.11.jar",
-      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b92/fabric-api-0.141.6+1.21.11.jar",
+      "url": "https://github.com/fzertey-collab/visuals-mode/releases/download/v1.0.0-b93/fabric-api-0.141.6+1.21.11.jar",
       "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
     }
   ]
